@@ -1,7 +1,5 @@
 # Cryptic
 
-![Status: Complete](https://img.shields.io/badge/Status-Complete-green.svg)
-
 What starts out as a regular Halloween evening for Oliver quickly turns into a confusing, disturbing
 mystery that must be solved. Explore the town of Auburn in search of answers. Will you be able to
 figure out what is going on?
